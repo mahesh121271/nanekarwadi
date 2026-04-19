@@ -1,0 +1,2894 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>नानेकरवाडी ग्रामपंचायत - Nanekarwadi Grampanchayat</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #FF6B00;
+    --deep-saffron: #E55A00;
+    --white: #FFFFFF;
+    --green: #138808;
+    --dark-green: #0A5C05;
+    --navy: #1A237E;
+    --gold: #FFD700;
+    --light-bg: #FFF8F0;
+    --card-bg: #FFFFFF;
+    --text-dark: #1A1A2E;
+    --text-mid: #3D3D5C;
+    --border: #E0D5C5;
+    --shadow: 0 4px 20px rgba(255,107,0,0.15);
+    --shadow-hover: 0 8px 30px rgba(255,107,0,0.25);
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family: 'Noto Sans Devanagari', 'Rajdhani', sans-serif;
+    background: var(--light-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  /* ===== HEADER ===== */
+  .top-bar {
+    background: linear-gradient(135deg, var(--navy), #283593);
+    color: white;
+    padding: 6px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+  }
+
+  .top-bar a { color: #90CAF9; text-decoration: none; margin-left: 15px; }
+  .top-bar a:hover { color: white; }
+
+  header {
+    background: linear-gradient(135deg, #FF6B00 0%, #E55A00 40%, #C44B00 100%);
+    color: white;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+
+  .header-main {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    gap: 15px;
+  }
+
+  .header-emblem {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 36px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+    border: 3px solid var(--gold);
+  }
+
+  .header-text { flex: 1; }
+  .header-text h1 { font-family: 'Tiro Devanagari Marathi', serif; font-size: 22px; font-weight: 700; letter-spacing: 1px; }
+  .header-text h2 { font-size: 14px; font-weight: 400; opacity: 0.9; }
+  .header-text p { font-size: 12px; opacity: 0.8; }
+
+  .header-actions { display: flex; gap: 8px; align-items: center; }
+
+  .btn-header {
+    padding: 7px 14px;
+    border-radius: 20px;
+    border: 2px solid rgba(255,255,255,0.6);
+    background: rgba(255,255,255,0.15);
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    transition: all 0.3s;
+    backdrop-filter: blur(5px);
+  }
+  .btn-header:hover { background: white; color: var(--saffron); }
+  .btn-header.primary { background: white; color: var(--saffron); font-weight: 600; }
+
+  /* ===== NAV ===== */
+  nav {
+    background: linear-gradient(135deg, var(--navy), #283593);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+
+  nav a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    padding: 12px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+  }
+
+  nav a:hover, nav a.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+    background: rgba(255,255,255,0.05);
+  }
+
+  /* ===== HERO BANNER ===== */
+  .hero {
+    background: linear-gradient(135deg, #FFF3E0, #FFF8E1, #F3E5F5);
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 30% 50%, rgba(255,107,0,0.08) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(19,136,8,0.06) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero h2 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 28px;
+    color: var(--saffron);
+    margin-bottom: 8px;
+  }
+
+  .hero p { color: var(--text-mid); font-size: 15px; max-width: 600px; margin: 0 auto 20px; }
+
+  .india-flag-strip {
+    height: 5px;
+    background: linear-gradient(90deg, #FF6B00 33%, white 33%, white 66%, var(--green) 66%);
+    width: 100%;
+  }
+
+  /* ===== QUICK SERVICES ===== */
+  .quick-services {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    background: white;
+    border-radius: 12px;
+    padding: 18px 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--saffron);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .service-card .icon { font-size: 32px; margin-bottom: 8px; }
+  .service-card h3 { font-size: 13px; color: var(--text-dark); font-weight: 600; line-height: 1.3; }
+  .service-card p { font-size: 11px; color: #888; margin-top: 4px; }
+
+  /* ===== SECTION TITLES ===== */
+  .section-title {
+    text-align: center;
+    padding: 25px 20px 10px;
+  }
+
+  .section-title h2 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 22px;
+    color: var(--navy);
+    position: relative;
+    display: inline-block;
+  }
+
+  .section-title h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    border-radius: 2px;
+    margin: 8px auto 0;
+  }
+
+  /* ===== PAGES ===== */
+  .page { display: none; animation: fadeIn 0.4s ease; }
+  .page.active { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== FORMS ===== */
+  .form-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px 40px;
+  }
+
+  .form-header {
+    background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+    color: white;
+    padding: 20px 25px;
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .form-header h2 { font-family: 'Tiro Devanagari Marathi', serif; font-size: 18px; }
+  .form-header p { font-size: 12px; opacity: 0.9; margin-top: 3px; }
+
+  .form-body {
+    background: white;
+    border-radius: 0 0 12px 12px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+  }
+
+  .form-section {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+
+  .form-section h3 {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--saffron);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .form-grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .form-grid.one { grid-template-columns: 1fr; }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .form-group.full { grid-column: 1 / -1; }
+
+  label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-mid);
+  }
+
+  label .req { color: red; margin-left: 2px; }
+
+  input[type="text"], input[type="email"], input[type="tel"], input[type="date"],
+  input[type="number"], select, textarea {
+    padding: 9px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 7px;
+    font-size: 13px;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    color: var(--text-dark);
+    background: #FAFAFA;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    width: 100%;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--saffron);
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.12);
+    background: white;
+  }
+
+  textarea { resize: vertical; min-height: 80px; }
+
+  /* Photo & Sign Upload */
+  .upload-box {
+    border: 2px dashed var(--saffron);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    background: #FFF8F0;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .upload-box:hover { background: #FFF0E0; border-color: var(--deep-saffron); }
+  .upload-box .upload-icon { font-size: 28px; margin-bottom: 6px; }
+  .upload-box p { font-size: 12px; color: #888; }
+  .upload-box strong { font-size: 13px; color: var(--saffron); }
+  .upload-box input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+
+  .preview-img {
+    width: 90px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--border);
+    margin-top: 8px;
+    display: none;
+  }
+
+  .sign-canvas-wrap { text-align: center; }
+  #signCanvas {
+    border: 2px solid var(--saffron);
+    border-radius: 8px;
+    background: white;
+    cursor: crosshair;
+    touch-action: none;
+    display: block;
+    margin: 0 auto 8px;
+  }
+
+  .canvas-btns { display: flex; gap: 8px; justify-content: center; margin-top: 6px; }
+
+  /* Buttons */
+  .btn {
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.3s;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+  }
+
+  .btn-primary { background: var(--saffron); color: white; }
+  .btn-primary:hover { background: var(--deep-saffron); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(255,107,0,0.35); }
+
+  .btn-success { background: var(--green); color: white; }
+  .btn-success:hover { background: var(--dark-green); }
+
+  .btn-outline { background: transparent; color: var(--saffron); border: 2px solid var(--saffron); }
+  .btn-outline:hover { background: var(--saffron); color: white; }
+
+  .btn-navy { background: var(--navy); color: white; }
+  .btn-navy:hover { background: #283593; }
+
+  .btn-grey { background: #607D8B; color: white; }
+  .btn-grey:hover { background: #455A64; }
+
+  .btn-sm { padding: 6px 12px; font-size: 11px; }
+
+  .form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  /* ===== OFFICIALS SECTION ===== */
+  .officials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .official-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+  }
+
+  .official-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+
+  .official-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 10px;
+    border: 3px solid white;
+    box-shadow: 0 3px 10px rgba(255,107,0,0.3);
+  }
+
+  .official-card h3 { font-size: 14px; font-weight: 600; color: var(--navy); }
+  .official-card .role { font-size: 11px; color: var(--saffron); font-weight: 600; margin: 3px 0; }
+  .official-card .contact { font-size: 11px; color: #666; }
+
+  /* ===== MODAL ===== */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    position: relative;
+    animation: slideIn 0.3s ease;
+  }
+
+  @keyframes slideIn {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #999;
+    line-height: 1;
+    transition: color 0.2s;
+  }
+  .modal-close:hover { color: var(--saffron); }
+
+  .modal h2 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    color: var(--navy);
+    margin-bottom: 20px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .modal-tabs { display: flex; gap: 0; margin-bottom: 20px; border: 1.5px solid var(--saffron); border-radius: 8px; overflow: hidden; }
+  .modal-tab { flex: 1; padding: 9px; border: none; background: white; color: var(--saffron); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.3s; font-family: 'Noto Sans Devanagari', sans-serif; }
+  .modal-tab.active { background: var(--saffron); color: white; }
+
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* ===== NOTICES ===== */
+  .notice-list { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+  .notice-item {
+    background: white;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--saffron);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: transform 0.2s;
+  }
+
+  .notice-item:hover { transform: translateX(5px); }
+  .notice-icon { font-size: 24px; flex-shrink: 0; }
+  .notice-text h4 { font-size: 14px; color: var(--navy); margin-bottom: 4px; }
+  .notice-text p { font-size: 12px; color: #666; }
+  .notice-date { font-size: 11px; color: var(--saffron); font-weight: 600; margin-top: 4px; display: block; }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-left: 8px;
+  }
+
+  .badge-new { background: #E8F5E9; color: var(--green); }
+  .badge-urgent { background: #FFEBEE; color: #D32F2F; }
+
+  /* ===== STATS BAR ===== */
+  .stats-bar {
+    background: linear-gradient(135deg, var(--navy), #283593);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .stat-item { text-align: center; color: white; }
+  .stat-item .num { font-size: 26px; font-weight: 700; color: var(--gold); }
+  .stat-item .lbl { font-size: 11px; opacity: 0.8; }
+
+  /* ===== PRINT PREVIEW ===== */
+  .print-preview {
+    display: none;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .print-doc {
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    padding: 30px;
+    position: relative;
+  }
+
+  .print-doc .watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 60px;
+    color: rgba(255,107,0,0.08);
+    font-weight: 900;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .print-header { text-align: center; border-bottom: 3px double var(--saffron); padding-bottom: 15px; margin-bottom: 15px; }
+  .print-header h2 { color: var(--saffron); font-size: 18px; }
+  .print-header h3 { color: var(--navy); font-size: 14px; }
+  .print-body table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .print-body td { padding: 7px 10px; border: 1px solid #ddd; }
+  .print-body td:first-child { font-weight: 600; background: #F5F5F5; width: 40%; }
+
+  .official-seal {
+    width: 80px;
+    height: 80px;
+    border: 3px solid var(--saffron);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    text-align: center;
+    color: var(--saffron);
+    font-weight: 600;
+    margin: 0 auto;
+    line-height: 1.2;
+  }
+
+  /* ===== EMAIL COMPOSE ===== */
+  .email-compose {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    max-width: 700px;
+    margin: 20px auto;
+  }
+
+  /* ===== CONTACT PAGE ===== */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+  }
+
+  .contact-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
+
+  .contact-card .icon { font-size: 40px; margin-bottom: 10px; }
+  .contact-card h3 { color: var(--navy); margin-bottom: 6px; font-size: 15px; }
+  .contact-card p { font-size: 13px; color: #666; }
+  .contact-card a { color: var(--saffron); text-decoration: none; font-weight: 600; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: linear-gradient(135deg, #1A1A2E, #16213E);
+    color: rgba(255,255,255,0.8);
+    padding: 30px 20px 15px;
+    margin-top: 40px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-brand h3 { color: var(--gold); font-size: 16px; margin-bottom: 8px; font-family: 'Tiro Devanagari Marathi', serif; }
+  .footer-brand p { font-size: 12px; line-height: 1.7; }
+
+  .footer-col h4 { color: var(--gold); font-size: 13px; margin-bottom: 10px; }
+  .footer-col a { display: block; font-size: 12px; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 5px; cursor: pointer; }
+  .footer-col a:hover { color: var(--saffron); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 15px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .copyright { color: var(--gold); font-weight: 600; }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--navy);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    gap: 10px;
+    max-width: 320px;
+    border-left: 4px solid var(--saffron);
+  }
+
+  .toast.show { display: flex; animation: toastIn 0.3s ease; }
+
+  @keyframes toastIn {
+    from { transform: translateX(100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 600px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .form-grid.three { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .header-text h1 { font-size: 16px; }
+    .top-bar { display: none; }
+  }
+
+  /* ===== GOVT LINKS PAGE ===== */
+  .agri-section { max-width: 1150px; margin: 0 auto; padding: 10px 20px 30px; }
+
+  .agri-category {
+    margin-bottom: 28px;
+  }
+
+  .agri-category-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--navy), #283593);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px 10px 0 0;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+  }
+
+  .agri-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 0;
+    border: 1.5px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+  }
+
+  .agri-link-card {
+    background: white;
+    border-right: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    transition: all 0.25s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .agri-link-card:hover {
+    background: linear-gradient(135deg, #FFF8F0, #FFF3E0);
+    transform: translateX(4px);
+  }
+
+  .agri-link-icon {
+    font-size: 26px;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .agri-link-info h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.3;
+    margin-bottom: 3px;
+  }
+
+  .agri-link-info p {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.4;
+  }
+
+  .agri-link-info .url-tag {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 10px;
+    color: var(--saffron);
+    background: #FFF3E0;
+    padding: 2px 7px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid #FFD180;
+  }
+
+  .agri-link-arrow {
+    margin-left: auto;
+    color: var(--saffron);
+    font-size: 16px;
+    flex-shrink: 0;
+    align-self: center;
+  }
+
+  .portal-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-left: 8px;
+  }
+
+  .badge-central { background: #E3F2FD; color: #1565C0; }
+  .badge-state { background: #E8F5E9; color: #2E7D32; }
+  .badge-direct { background: #FFF3E0; color: #E65100; }
+
+  .agri-hero {
+    background: linear-gradient(135deg, #E8F5E9, #F1F8E9, #E3F2FD);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    border: 1px solid #C8E6C9;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .agri-hero-text h2 { color: var(--green); font-size: 18px; margin-bottom: 5px; font-family: 'Tiro Devanagari Marathi', serif; }
+  .agri-hero-text p { font-size: 13px; color: #555; }
+
+  /* ===== PRINT ===== */
+  @media print {
+    header, nav, .top-bar, .quick-services, footer, .form-actions, .india-flag-strip { display: none !important; }
+    .print-doc { border: none; }
+    body { background: white; }
+  }
+
+  .tag-new::after {
+    content: 'नवीन';
+    background: var(--green);
+    color: white;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 9px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+
+  .ribbon {
+    background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div>📞 ग्रामपंचायत कार्यालय: 020-XXXXXXXX | 📧 grampanchayat.nanekarwadi@gmail.com</div>
+  <div>
+    <a href="#" onclick="showPage('home')">🏠 मुख्यपृष्ठ</a>
+    <a href="#" onclick="showPage('contact')">📞 संपर्क</a>
+    <a href="#" onclick="openModal('loginModal')">🔐 लॉगिन</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-main">
+    <div class="header-emblem">🏛️</div>
+    <div class="header-text">
+      <h1>नानेकरवाडी ग्रामपंचायत</h1>
+      <h2>Nanekarwadi Grampanchayat | तालुका: खेड, जिल्हा: पुणे</h2>
+      <p>महाराष्ट्र शासन | Government of Maharashtra</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn-header" onclick="openModal('emailModal')">📧 ईमेल</button>
+      <button class="btn-header" onclick="openModal('loginModal')">🔐 लॉगिन</button>
+      <button class="btn-header primary" onclick="openModal('regModal')">📝 नोंदणी</button>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <a onclick="showPage('home')" class="active" id="nav-home">🏠 मुख्यपृष्ठ</a>
+  <a onclick="showPage('form712')" id="nav-form712">📄 ७/१२ उतारा</a>
+  <a onclick="showPage('form8a')" id="nav-form8a">📋 ८अ उतारा</a>
+  <a onclick="showPage('property')" id="nav-property">🏠 मालमत्ता पत्रक</a>
+  <a onclick="showPage('citysurvey')" id="nav-citysurvey">🗺️ सिटी सर्वे</a>
+  <a onclick="showPage('varas')" id="nav-varas">👨‍👩‍👦 वारस नोंद</a>
+  <a onclick="showPage('gift')" id="nav-gift">🎁 जमीन बक्षीस</a>
+  <a onclick="showPage('kulkayada')" id="nav-kulkayada">⚖️ कुळ कायदा</a>
+  <a onclick="showPage('agrilinks')" id="nav-agrilinks">🌾 शेती सरकारी लिंक</a>
+  <a onclick="showPage('officials')" id="nav-officials">👥 अधिकारी</a>
+  <a onclick="showPage('notices')" id="nav-notices">📢 सूचना</a>
+  <a onclick="showPage('contact')" id="nav-contact">📞 संपर्क</a>
+</nav>
+
+<div class="india-flag-strip"></div>
+
+<!-- ===================== HOME PAGE ===================== -->
+<div id="page-home" class="page active">
+  <!-- Hero -->
+  <div class="hero">
+    <h2>🙏 नानेकरवाडी ग्रामपंचायत मध्ये आपले स्वागत आहे</h2>
+    <p>सर्व सरकारी सेवा, अर्ज, उतारे एकाच ठिकाणी उपलब्ध. ऑनलाईन अर्ज करा, PDF डाउनलोड करा.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+      <button class="btn btn-primary" onclick="showPage('form712')">📄 ७/१२ उतारा अर्ज</button>
+      <button class="btn btn-navy" onclick="showPage('varas')">👨‍👩‍👦 वारस नोंद अर्ज</button>
+      <button class="btn btn-success" onclick="showPage('notices')">📢 ताज्या सूचना</button>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="stat-item"><div class="num">2,450</div><div class="lbl">लोकसंख्या</div></div>
+    <div class="stat-item"><div class="num">485</div><div class="lbl">घरे</div></div>
+    <div class="stat-item"><div class="num">12</div><div class="lbl">सेवा उपलब्ध</div></div>
+    <div class="stat-item"><div class="num">1,230</div><div class="lbl">अर्ज प्रक्रिया</div></div>
+    <div class="stat-item"><div class="num">98%</div><div class="lbl">समाधान दर</div></div>
+  </div>
+
+  <!-- Quick Services -->
+  <div class="section-title"><h2>🚀 जलद सेवा</h2></div>
+  <div class="quick-services">
+    <div class="service-card" onclick="showPage('form712')">
+      <div class="icon">📄</div>
+      <h3>७/१२ उतारा</h3>
+      <p>7/12 Utara</p>
+    </div>
+    <div class="service-card" onclick="showPage('form8a')">
+      <div class="icon">📋</div>
+      <h3>८अ उतारा</h3>
+      <p>8A Extract</p>
+    </div>
+    <div class="service-card" onclick="showPage('property')">
+      <div class="icon">🏘️</div>
+      <h3>मालमत्ता पत्रक</h3>
+      <p>Property Card</p>
+    </div>
+    <div class="service-card" onclick="showPage('citysurvey')">
+      <div class="icon">🗺️</div>
+      <h3>सिटी सर्वे</h3>
+      <p>City Survey</p>
+    </div>
+    <div class="service-card" onclick="showPage('varas')">
+      <div class="icon">👨‍👩‍👦</div>
+      <h3>वारस नोंद</h3>
+      <p>Heir Registration</p>
+    </div>
+    <div class="service-card" onclick="showPage('gift')">
+      <div class="icon">🎁</div>
+      <h3>जमीन बक्षीस</h3>
+      <p>Land Gift Deed</p>
+    </div>
+    <div class="service-card" onclick="showPage('kulkayada')">
+      <div class="icon">⚖️</div>
+      <h3>कुळ कायदा</h3>
+      <p>Tenancy Act</p>
+    </div>
+    <div class="service-card" onclick="showPage('officials')">
+      <div class="icon">👤</div>
+      <h3>सरपंच अर्ज</h3>
+      <p>Sarpanch Form</p>
+    </div>
+    <div class="service-card" onclick="showPage('officials')">
+      <div class="icon">📝</div>
+      <h3>ग्रामसेवक अर्ज</h3>
+      <p>Gramsevak Form</p>
+    </div>
+    <div class="service-card" onclick="showPage('officials')">
+      <div class="icon">🏛️</div>
+      <h3>तलाठी अर्ज</h3>
+      <p>Talathi Form</p>
+    </div>
+    <div class="service-card" onclick="openModal('emailModal')">
+      <div class="icon">📧</div>
+      <h3>ईमेल सेवा</h3>
+      <p>Email Service</p>
+    </div>
+    <div class="service-card" onclick="showPage('notices')">
+      <div class="icon">📢</div>
+      <h3>सूचना फलक</h3>
+      <p>Notice Board</p>
+    </div>
+  </div>
+
+  <!-- Notices preview -->
+  <div class="section-title"><h2>🌾 महत्वाचे सरकारी पोर्टल</h2></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:0 20px 10px;max-width:1200px;margin:0 auto;">
+    <a href="https://mahabhulekh.maharashtra.gov.in/" target="_blank" style="background:white;border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:var(--text-dark);box-shadow:var(--shadow);border:2px solid transparent;transition:all 0.3s;display:block;" onmouseover="this.style.borderColor='var(--saffron)'" onmouseout="this.style.borderColor='transparent'">
+      <div style="font-size:26px;margin-bottom:5px;">📄</div><div style="font-size:12px;font-weight:600;">महाभूलेख<br><span style="font-size:10px;color:var(--saffron);">७/१२, ८अ उतारा</span></div>
+    </a>
+    <a href="https://pmkisan.gov.in/" target="_blank" style="background:white;border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:var(--text-dark);box-shadow:var(--shadow);border:2px solid transparent;transition:all 0.3s;display:block;" onmouseover="this.style.borderColor='var(--saffron)'" onmouseout="this.style.borderColor='transparent'">
+      <div style="font-size:26px;margin-bottom:5px;">💰</div><div style="font-size:12px;font-weight:600;">PM-KISAN<br><span style="font-size:10px;color:var(--saffron);">₹6000 अनुदान</span></div>
+    </a>
+    <a href="https://pmfby.gov.in/" target="_blank" style="background:white;border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:var(--text-dark);box-shadow:var(--shadow);border:2px solid transparent;transition:all 0.3s;display:block;" onmouseover="this.style.borderColor='var(--saffron)'" onmouseout="this.style.borderColor='transparent'">
+      <div style="font-size:26px;margin-bottom:5px;">☔</div><div style="font-size:12px;font-weight:600;">PMFBY<br><span style="font-size:10px;color:var(--saffron);">पीक विमा</span></div>
+    </a>
+    <a href="https://mahadbt.maharashtra.gov.in/Farmer/RegistrationLogin/RegistrationLogin" target="_blank" style="background:white;border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:var(--text-dark);box-shadow:var(--shadow);border:2px solid transparent;transition:all 0.3s;display:block;" onmouseover="this.style.borderColor='var(--saffron)'" onmouseout="this.style.borderColor='transparent'">
+      <div style="font-size:26px;margin-bottom:5px;">🌱</div><div style="font-size:12px;font-weight:600;">महाडीबीटी<br><span style="font-size:10px;color:var(--saffron);">शेती अनुदान</span></div>
+    </a>
+    <a href="https://mhfr.agristack.gov.in/" target="_blank" style="background:white;border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:var(--text-dark);box-shadow:var(--shadow);border:2px solid transparent;transition:all 0.3s;display:block;" onmouseover="this.style.borderColor='var(--saffron)'" onmouseout="this.style.borderColor='transparent'">
+      <div style="font-size:26px;margin-bottom:5px;">🪪</div><div style="font-size:12px;font-weight:600;">AgriStack<br><span style="font-size:10px;color:var(--saffron);">शेतकरी ID</span></div>
+    </a>
+    <a onclick="showPage('agrilinks')" style="background:linear-gradient(135deg,var(--saffron),var(--deep-saffron));border-radius:10px;padding:14px;text-align:center;text-decoration:none;color:white;box-shadow:var(--shadow);cursor:pointer;display:block;">
+      <div style="font-size:26px;margin-bottom:5px;">🔗</div><div style="font-size:12px;font-weight:600;">सर्व पोर्टल<br><span style="font-size:10px;opacity:0.9;">All Govt Links</span></div>
+    </a>
+  </div>
+
+  <!-- Notices preview -->
+  <div class="section-title"><h2>📢 ताज्या सूचना</h2></div>
+  <div class="notice-list">
+    <div class="notice-item">
+      <div class="notice-icon">📢</div>
+      <div class="notice-text">
+        <h4>ग्रामसभा सूचना <span class="badge badge-new">नवीन</span></h4>
+        <p>दि. २५ एप्रिल २०२५ रोजी ग्रामसभा आयोजित करण्यात आली आहे. सर्व नागरिकांनी उपस्थित राहावे.</p>
+        <span class="notice-date">📅 एप्रिल १८, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:var(--green)">
+      <div class="notice-icon">💧</div>
+      <div class="notice-text">
+        <h4>पाणी पुरवठा वेळापत्रक</h4>
+        <p>नवीन पाणी पुरवठा वेळापत्रक जाहीर. सकाळी ७ ते ९ व संध्याकाळी ५ ते ७.</p>
+        <span class="notice-date">📅 एप्रिल १५, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:#D32F2F">
+      <div class="notice-icon">⚠️</div>
+      <div class="notice-text">
+        <h4>मालमत्ता कर भरणे <span class="badge badge-urgent">तातडी</span></h4>
+        <p>मालमत्ता कराची अंतिम तारीख ३० एप्रिल आहे. लवकरात लवकर कर भरणे अनिवार्य.</p>
+        <span class="notice-date">📅 एप्रिल १०, २०२५</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== 7/12 FORM ===================== -->
+<div id="page-form712" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">📄</div>
+      <div>
+        <h2>७/१२ उतारा अर्ज | 7/12 Utara Application</h2>
+        <p>जमाबंदी आयुक्त कार्यालय, महाराष्ट्र | Maharashtra Land Records</p>
+      </div>
+    </div>
+    <div class="form-body">
+
+      <div class="form-section">
+        <h3>🏛️ कार्यालयीन माहिती</h3>
+        <div class="form-grid three">
+          <div class="form-group">
+            <label>जिल्हा <span class="req">*</span></label>
+            <input type="text" value="पुणे" readonly>
+          </div>
+          <div class="form-group">
+            <label>तालुका <span class="req">*</span></label>
+            <input type="text" value="खेड" readonly>
+          </div>
+          <div class="form-group">
+            <label>गाव <span class="req">*</span></label>
+            <input type="text" value="नानेकरवाडी" readonly>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>👤 अर्जदाराची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>अर्जदाराचे पूर्ण नाव (मराठी) <span class="req">*</span></label>
+            <input type="text" id="f712name" placeholder="उदा: रामचंद्र शिवाजी पाटील">
+          </div>
+          <div class="form-group">
+            <label>Full Name (English) <span class="req">*</span></label>
+            <input type="text" placeholder="e.g. Ramchandra Shivaji Patil">
+          </div>
+          <div class="form-group">
+            <label>आधार क्रमांक <span class="req">*</span></label>
+            <input type="text" placeholder="XXXX XXXX XXXX" maxlength="14">
+          </div>
+          <div class="form-group">
+            <label>मोबाईल नंबर <span class="req">*</span></label>
+            <input type="tel" id="f712mob" placeholder="9XXXXXXXXX">
+          </div>
+          <div class="form-group full">
+            <label>पत्ता <span class="req">*</span></label>
+            <textarea placeholder="संपूर्ण पत्ता लिहा..."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>🌾 जमीन माहिती</h3>
+        <div class="form-grid three">
+          <div class="form-group">
+            <label>सर्वे / गट नंबर <span class="req">*</span></label>
+            <input type="text" id="f712survey" placeholder="उदा: १२३/अ">
+          </div>
+          <div class="form-group">
+            <label>हिस्सा क्रमांक</label>
+            <input type="text" placeholder="उदा: १">
+          </div>
+          <div class="form-group">
+            <label>क्षेत्रफळ (हेक्टर)</label>
+            <input type="number" placeholder="0.00" step="0.01">
+          </div>
+          <div class="form-group">
+            <label>उतारा प्रकार <span class="req">*</span></label>
+            <select>
+              <option>-- निवडा --</option>
+              <option>खाते उतारा</option>
+              <option>फेरफार उतारा</option>
+              <option>हक्क नोंदणी उतारा</option>
+              <option>पीक पाहणी उतारा</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>वर्ष <span class="req">*</span></label>
+            <select>
+              <option>२०२५-२६</option>
+              <option>२०२४-२५</option>
+              <option>२०२३-२४</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>प्रती संख्या</label>
+            <select>
+              <option>१</option><option>२</option><option>३</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>📸 छायाचित्र व स्वाक्षरी</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">अर्जदाराचा फोटो</label>
+            <div class="upload-box" onclick="document.getElementById('photo712').click()">
+              <input type="file" id="photo712" accept="image/*" onchange="previewImg(this,'prev712')">
+              <div class="upload-icon">📷</div>
+              <strong>फोटो अपलोड करा</strong>
+              <p>JPG/PNG (Max 2MB)</p>
+              <img id="prev712" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">ओळखपत्र (आधार/पॅन)</label>
+            <div class="upload-box" onclick="document.getElementById('id712').click()">
+              <input type="file" id="id712" accept="image/*,application/pdf" onchange="previewImg(this,'previd712')">
+              <div class="upload-icon">🪪</div>
+              <strong>ओळखपत्र अपलोड</strong>
+              <p>JPG/PDF (Max 2MB)</p>
+              <img id="previd712" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">डिजिटल स्वाक्षरी करा</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvas712" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvas712')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvas712')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द करा</button>
+        <button class="btn btn-outline" onclick="previewForm('712')">👁️ Preview</button>
+        <button class="btn btn-navy" onclick="downloadPDF('712 उतारा अर्ज')">📥 PDF डाउनलोड</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट करा</button>
+        <button class="btn btn-primary" onclick="submitForm('७/१२ उतारा')">✅ अर्ज सादर करा</button>
+      </div>
+    </div>
+
+    <!-- Print Preview Area -->
+    <div id="printarea712" class="print-preview">
+      <div class="print-doc">
+        <div class="watermark">ग्रामपंचायत</div>
+        <div class="print-header">
+          <h2>🏛️ नानेकरवाडी ग्रामपंचायत</h2>
+          <h3>७/१२ उतारा अर्ज | तालुका: खेड, जिल्हा: पुणे</h3>
+          <p style="font-size:11px;color:#666;">अर्ज क्रमांक: NW/712/<span id="appno"></span></p>
+        </div>
+        <div class="print-body">
+          <table>
+            <tr><td>अर्जदाराचे नाव</td><td id="pname712">-</td></tr>
+            <tr><td>मोबाईल</td><td id="pmob712">-</td></tr>
+            <tr><td>सर्वे नंबर</td><td id="psurvey712">-</td></tr>
+            <tr><td>जिल्हा</td><td>पुणे</td></tr>
+            <tr><td>तालुका</td><td>खेड</td></tr>
+            <tr><td>गाव</td><td>नानेकरवाडी</td></tr>
+            <tr><td>अर्ज तारीख</td><td id="pdate712"></td></tr>
+          </table>
+          <div style="display:flex;justify-content:space-between;margin-top:30px;align-items:flex-end;">
+            <div style="text-align:center;">
+              <div style="width:80px;height:40px;border-bottom:1px solid #333;margin-bottom:5px;"></div>
+              <p style="font-size:11px;">अर्जदाराची स्वाक्षरी</p>
+            </div>
+            <div class="official-seal">ग्रामपंचायत<br>नानेकरवाडी<br>शिक्का</div>
+            <div style="text-align:center;">
+              <div style="width:80px;height:40px;border-bottom:1px solid #333;margin-bottom:5px;"></div>
+              <p style="font-size:11px;">ग्रामसेवक स्वाक्षरी</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:15px;">
+        <button class="btn btn-primary" onclick="window.print()">🖨️ प्रिंट</button>
+        <button class="btn btn-grey" onclick="hidePrint('printarea712')">❌ बंद</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== 8A FORM ===================== -->
+<div id="page-form8a" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">📋</div>
+      <div>
+        <h2>८अ उतारा अर्ज | 8A Extract Application</h2>
+        <p>जमीन महसूल नोंदी | Land Revenue Records</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>🏛️ कार्यालयीन माहिती</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>जिल्हा</label><input type="text" value="पुणे" readonly></div>
+          <div class="form-group"><label>तालुका</label><input type="text" value="खेड" readonly></div>
+          <div class="form-group"><label>गाव</label><input type="text" value="नानेकरवाडी" readonly></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>👤 खातेदाराची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>खातेदाराचे नाव <span class="req">*</span></label><input type="text" placeholder="पूर्ण नाव लिहा"></div>
+          <div class="form-group"><label>खाते क्रमांक <span class="req">*</span></label><input type="text" placeholder="खाते क्र."></div>
+          <div class="form-group"><label>आधार क्रमांक</label><input type="text" placeholder="XXXX XXXX XXXX"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group full"><label>पत्ता</label><textarea placeholder="पूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 फोटो व स्वाक्षरी</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">अर्जदाराचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prev8a')">
+              <div class="upload-icon">📷</div>
+              <strong>फोटो अपलोड</strong>
+              <p>JPG/PNG</p>
+              <img id="prev8a" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">ओळखपत्र</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*,application/pdf">
+              <div class="upload-icon">🪪</div>
+              <strong>ओळखपत्र अपलोड</strong>
+              <p>JPG/PDF</p>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvas8a" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvas8a')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvas8a')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('8A उतारा अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('८अ उतारा')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PROPERTY CARD ===================== -->
+<div id="page-property" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">🏘️</div>
+      <div>
+        <h2>मालमत्ता पत्रक अर्ज | Property Card Application</h2>
+        <p>शहर सर्वेक्षण कार्यालय | City Survey Office</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>👤 अर्जदाराची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>पूर्ण नाव <span class="req">*</span></label><input type="text" placeholder="अर्जदाराचे नाव"></div>
+          <div class="form-group"><label>वडिलांचे / पतीचे नाव</label><input type="text" placeholder="वडिलांचे नाव"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group"><label>ईमेल</label><input type="email" placeholder="email@example.com"></div>
+          <div class="form-group full"><label>रहिवासी पत्ता <span class="req">*</span></label><textarea placeholder="संपूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🏠 मालमत्ता तपशील</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>सर्वे नंबर <span class="req">*</span></label><input type="text" placeholder="उदा: ४५/अ"></div>
+          <div class="form-group"><label>सब डिव्हिजन</label><input type="text" placeholder="उपविभाग"></div>
+          <div class="form-group"><label>क्षेत्रफळ (चौ.मी.)</label><input type="number" placeholder="0.00"></div>
+          <div class="form-group"><label>मालमत्ता प्रकार</label>
+            <select>
+              <option>निवासी</option><option>व्यापारी</option><option>औद्योगिक</option><option>शेती</option>
+            </select>
+          </div>
+          <div class="form-group"><label>रस्त्याचे नाव</label><input type="text" placeholder="रस्त्याचे नाव"></div>
+          <div class="form-group"><label>वार्ड नंबर</label><input type="text" placeholder="वार्ड क्र."></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📄 आवश्यक कागदपत्रे अपलोड</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">अर्जदाराचा फोटो <span class="req">*</span></label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevProp')">
+              <div class="upload-icon">📷</div>
+              <strong>फोटो अपलोड</strong>
+              <img id="prevProp" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">आधार कार्ड <span class="req">*</span></label>
+            <div class="upload-box">
+              <input type="file" accept="image/*,application/pdf">
+              <div class="upload-icon">🪪</div>
+              <strong>आधार अपलोड</strong>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी <span class="req">*</span></label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasProp" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasProp')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasProp')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('मालमत्ता पत्रक अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('मालमत्ता पत्रक')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== CITY SURVEY ===================== -->
+<div id="page-citysurvey" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">🗺️</div>
+      <div>
+        <h2>सिटी सर्वे सुविधा | City Survey Facility</h2>
+        <p>शहर सर्वेक्षण, जमीन मोजणी व नकाशा सेवा</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>👤 अर्जदाराची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>पूर्ण नाव <span class="req">*</span></label><input type="text" placeholder="नाव लिहा"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group"><label>ईमेल</label><input type="email" placeholder="email@example.com"></div>
+          <div class="form-group"><label>अर्ज तारीख</label><input type="date"></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📍 सर्वे तपशील</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>सर्वे प्रकार <span class="req">*</span></label>
+            <select>
+              <option>-- निवडा --</option>
+              <option>जमीन मोजणी</option>
+              <option>सीमांकन</option>
+              <option>नकाशा प्रत</option>
+              <option>चौदा नंबर उतारा</option>
+              <option>सिटी सर्वे उतारा</option>
+            </select>
+          </div>
+          <div class="form-group"><label>सर्वे नंबर <span class="req">*</span></label><input type="text" placeholder="उदा: ७८/ब"></div>
+          <div class="form-group"><label>क्षेत्रफळ (हेक्टर)</label><input type="number" step="0.001" placeholder="0.000"></div>
+          <div class="form-group full"><label>जमीनीचे ठिकाण / वर्णन</label><textarea placeholder="जमीनीची संपूर्ण माहिती लिहा..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 फोटो व स्वाक्षरी</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">अर्जदाराचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevCS')">
+              <div class="upload-icon">📷</div><strong>फोटो अपलोड</strong>
+              <img id="prevCS" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">जागेचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevCS2')">
+              <div class="upload-icon">🏞️</div><strong>जागेचा फोटो</strong>
+              <img id="prevCS2" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasCS" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasCS')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasCS')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('सिटी सर्वे अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('सिटी सर्वे')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== VARAS NOND ===================== -->
+<div id="page-varas" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">👨‍👩‍👦</div>
+      <div>
+        <h2>वारस नोंद अर्ज | Heir Registration Application</h2>
+        <p>मृत व्यक्तीच्या जमिनीचे वारस नोंदणी</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>💀 मृत व्यक्तीची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>मृत व्यक्तीचे नाव <span class="req">*</span></label><input type="text" placeholder="पूर्ण नाव"></div>
+          <div class="form-group"><label>मृत्यू तारीख <span class="req">*</span></label><input type="date"></div>
+          <div class="form-group"><label>मृत्यू प्रमाणपत्र क्रमांक</label><input type="text" placeholder="DC-XXXX"></div>
+          <div class="form-group"><label>खाते क्रमांक / गट क्रमांक</label><input type="text" placeholder="खाते क्र."></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>👤 अर्जदार (वारस) माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>वारसाचे नाव <span class="req">*</span></label><input type="text" placeholder="वारसाचे पूर्ण नाव"></div>
+          <div class="form-group"><label>मृताशी नाते <span class="req">*</span></label>
+            <select><option>-- नाते निवडा --</option><option>मुलगा</option><option>मुलगी</option><option>पती</option><option>पत्नी</option><option>भाऊ</option><option>बहीण</option><option>नातू</option><option>इतर</option></select>
+          </div>
+          <div class="form-group"><label>आधार क्रमांक</label><input type="text" placeholder="XXXX XXXX XXXX"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group full"><label>पत्ता</label><textarea placeholder="वारसाचा पूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🌾 जमीन माहिती</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>सर्वे/गट नंबर <span class="req">*</span></label><input type="text" placeholder="सर्वे क्र."></div>
+          <div class="form-group"><label>क्षेत्रफळ</label><input type="text" placeholder="हेक्टर/आर"></div>
+          <div class="form-group"><label>जमीन प्रकार</label>
+            <select><option>जिरायत</option><option>बागायत</option><option>भात</option></select>
+          </div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 छायाचित्र व कागदपत्रे</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">वारसाचा फोटो <span class="req">*</span></label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevV')">
+              <div class="upload-icon">📷</div><strong>फोटो अपलोड</strong>
+              <img id="prevV" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">मृत्यू प्रमाणपत्र <span class="req">*</span></label>
+            <div class="upload-box">
+              <input type="file" accept="image/*,application/pdf">
+              <div class="upload-icon">📜</div><strong>मृत्यू प्रमाणपत्र</strong>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी <span class="req">*</span></label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasV" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasV')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasV')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('वारस नोंद अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('वारस नोंद')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== LAND GIFT ===================== -->
+<div id="page-gift" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">🎁</div>
+      <div>
+        <h2>जमीन बक्षीस अर्ज | Land Gift Deed Application</h2>
+        <p>महाराष्ट्र जमीन महसूल अधिनियम अंतर्गत</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>🎁 देणगीदार (Donor) माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>देणगीदाराचे नाव <span class="req">*</span></label><input type="text" placeholder="पूर्ण नाव"></div>
+          <div class="form-group"><label>आधार क्रमांक</label><input type="text" placeholder="XXXX XXXX XXXX"></div>
+          <div class="form-group"><label>मोबाईल</label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group"><label>ईमेल</label><input type="email" placeholder="email@example.com"></div>
+          <div class="form-group full"><label>पत्ता</label><textarea placeholder="पूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🤲 प्राप्तकर्ता (Recipient) माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>प्राप्तकर्त्याचे नाव <span class="req">*</span></label><input type="text" placeholder="पूर्ण नाव"></div>
+          <div class="form-group"><label>देणगीदाराशी नाते</label>
+            <select><option>मुलगा</option><option>मुलगी</option><option>पत्नी</option><option>भाऊ</option><option>बहीण</option><option>इतर</option></select>
+          </div>
+          <div class="form-group"><label>आधार क्रमांक</label><input type="text" placeholder="XXXX XXXX XXXX"></div>
+          <div class="form-group"><label>मोबाईल</label><input type="tel" placeholder="9XXXXXXXXX"></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🌾 जमीन तपशील</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>सर्वे/गट नंबर <span class="req">*</span></label><input type="text" placeholder="सर्वे क्र."></div>
+          <div class="form-group"><label>क्षेत्रफळ (हे/आर/चौ.मी.) <span class="req">*</span></label><input type="text" placeholder="उदा: ०-२०-०"></div>
+          <div class="form-group"><label>जमीन प्रकार</label>
+            <select><option>जिरायत</option><option>बागायत</option><option>नगरी जमीन</option></select>
+          </div>
+          <div class="form-group full"><label>जमीनीचे सीमांकन (चतुःसीमा)</label><textarea placeholder="पूर्व: ... पश्चिम: ... उत्तर: ... दक्षिण: ..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 फोटो व स्वाक्षरी</h3>
+        <div class="form-grid" style="grid-template-columns:1fr 1fr 1fr 1fr">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">देणगीदाराचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevG1')">
+              <div class="upload-icon">📷</div><strong>फोटो</strong>
+              <img id="prevG1" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">प्राप्तकर्त्याचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevG2')">
+              <div class="upload-icon">📷</div><strong>फोटो</strong>
+              <img id="prevG2" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">देणगीदार स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasG1" width="130" height="60" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasG1')">🗑️</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasG1')">💾</button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">प्राप्तकर्ता स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasG2" width="130" height="60" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasG2')">🗑️</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasG2')">💾</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('जमीन बक्षीस अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('जमीन बक्षीस')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== KUL KAYADA ===================== -->
+<div id="page-kulkayada" class="page">
+  <div class="form-container">
+    <div class="form-header">
+      <div style="font-size:32px">⚖️</div>
+      <div>
+        <h2>कुळ कायदा अर्ज | Tenancy Act Application</h2>
+        <p>महाराष्ट्र जमीन महसूल (कुळवहिवाट) अधिनियम</p>
+      </div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>🏛️ अर्जाचा प्रकार</h3>
+        <div class="form-grid one">
+          <div class="form-group">
+            <label>कुळ कायदा अर्ज प्रकार <span class="req">*</span></label>
+            <select>
+              <option>-- प्रकार निवडा --</option>
+              <option>कुळाची नोंद करणे</option>
+              <option>कुळ हक्क प्रमाणपत्र</option>
+              <option>कुळ हक्क खरेदी (Purchase by Tenant)</option>
+              <option>कुळाची बेदखल</option>
+              <option>जमीन परत मागणे</option>
+              <option>कुळ वहिवाट प्रमाणपत्र</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>👤 कुळाची माहिती (Tenant Details)</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>कुळाचे नाव <span class="req">*</span></label><input type="text" placeholder="पूर्ण नाव"></div>
+          <div class="form-group"><label>वडिलांचे नाव</label><input type="text" placeholder="वडिलांचे नाव"></div>
+          <div class="form-group"><label>आधार क्रमांक</label><input type="text" placeholder="XXXX XXXX XXXX"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group full"><label>पत्ता</label><textarea placeholder="पूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🧑‍🌾 जमीन मालकाची माहिती (Landlord Details)</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>जमीन मालकाचे नाव <span class="req">*</span></label><input type="text" placeholder="मालकाचे नाव"></div>
+          <div class="form-group"><label>मालकाचा मोबाईल</label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group full"><label>मालकाचा पत्ता</label><textarea placeholder="मालकाचा पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>🌾 जमीन माहिती</h3>
+        <div class="form-grid three">
+          <div class="form-group"><label>गट/सर्वे नंबर <span class="req">*</span></label><input type="text" placeholder="गट क्र."></div>
+          <div class="form-group"><label>क्षेत्रफळ</label><input type="text" placeholder="हे/आर"></div>
+          <div class="form-group"><label>कुळवहिवाट वर्षे</label><input type="number" placeholder="किती वर्षे"></div>
+          <div class="form-group"><label>वार्षिक भाडे (रु.)</label><input type="number" placeholder="0"></div>
+          <div class="form-group"><label>भाडेकरार तारीख</label><input type="date"></div>
+          <div class="form-group"><label>पीक प्रकार</label><input type="text" placeholder="मुख्य पीक"></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 फोटो व स्वाक्षरी</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">कुळाचा फोटो</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevKK')">
+              <div class="upload-icon">📷</div><strong>फोटो अपलोड</strong>
+              <img id="prevKK" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">भाडेकरार दस्तऐवज</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*,application/pdf">
+              <div class="upload-icon">📃</div><strong>दस्तऐवज अपलोड</strong>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasKK" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasKK')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasKK')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('कुळ कायदा अर्ज')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('कुळ कायदा')">✅ सादर करा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== AGRICULTURE GOVT LINKS PAGE ===================== -->
+<div id="page-agrilinks" class="page">
+  <div class="section-title"><h2>🌾 शेती सरकारी ऑनलाईन पोर्टल | Agriculture Government Online Portals</h2></div>
+
+  <div class="agri-section">
+
+    <div class="agri-hero">
+      <div style="font-size:52px">🇮🇳</div>
+      <div class="agri-hero-text">
+        <h2>भारत सरकार व महाराष्ट्र शासन - शेती अधिकृत पोर्टल</h2>
+        <p>सर्व लिंक थेट भारत सरकार व महाराष्ट्र शासनाच्या अधिकृत संकेतस्थळांशी जोडलेल्या आहेत. <br>खालील कोणत्याही लिंकवर क्लिक केल्यावर तुम्ही थेट सरकारी पोर्टलवर जाल.</p>
+        <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+          <span class="portal-badge badge-central">🏛️ केंद्र सरकार</span>
+          <span class="portal-badge badge-state">🏗️ महाराष्ट्र शासन</span>
+          <span class="portal-badge badge-direct">🔗 थेट लिंक</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1. LAND RECORDS -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        📄 जमीन नोंदी | Land Records Portals
+        <span class="portal-badge badge-state" style="margin-left:auto;">महाराष्ट्र शासन</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://mahabhulekh.maharashtra.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📄</div>
+          <div class="agri-link-info">
+            <h4>महाभूलेख - ७/१२ व ८अ उतारा</h4>
+            <p>७/१२, ८अ, मालमत्ता पत्रक ऑनलाईन पाहा व डाउनलोड करा</p>
+            <span class="url-tag">mahabhulekh.maharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🗺️</div>
+          <div class="agri-link-info">
+            <h4>महाभूमी - भूलेख पोर्टल</h4>
+            <p>जमीन नकाशा, सातबारा उतारा, गाव नमुना ऑनलाईन</p>
+            <span class="url-tag">bhulekh.mahabhumi.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://igrmaharashtra.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏛️</div>
+          <div class="agri-link-info">
+            <h4>नोंदणी व मुद्रांक - IGR Maharashtra</h4>
+            <p>जमीन नोंदणी, मुद्रांक शुल्क, दस्तऐवज नोंदणी</p>
+            <span class="url-tag">igrmaharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://digitalsatbara.mahabhumi.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📋</div>
+          <div class="agri-link-info">
+            <h4>डिजिटल सातबारा</h4>
+            <p>डिजिटली स्वाक्षरित सातबारा उतारा डाउनलोड करा</p>
+            <span class="url-tag">digitalsatbara.mahabhumi.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pdeigr.maharashtra.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🔍</div>
+          <div class="agri-link-info">
+            <h4>मालमत्ता नोंदणी शोध</h4>
+            <p>नोंदणीकृत दस्तऐवज शोध व माहिती</p>
+            <span class="url-tag">pdeigr.maharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://efilingigr.maharashtra.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📝</div>
+          <div class="agri-link-info">
+            <h4>e-Filing IGR Maharashtra</h4>
+            <p>ऑनलाईन मुद्रांक खरेदी व दस्तऐवज नोंदणी</p>
+            <span class="url-tag">efilingigr.maharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2. FARMER REGISTRATION & ID -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        👨‍🌾 शेतकरी नोंदणी व ओळख | Farmer Registration & Identity
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र सरकार</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://mhfr.agristack.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🪪</div>
+          <div class="agri-link-info">
+            <h4>AgriStack - शेतकरी नोंदणी (महाराष्ट्र)</h4>
+            <p>शेतकरी ID नोंदणी, आधार लिंकिंग, जमीन माहिती अपडेट</p>
+            <span class="url-tag">mhfr.agristack.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pmkisan.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">💰</div>
+          <div class="agri-link-info">
+            <h4>PM-KISAN सन्मान निधी</h4>
+            <p>₹६,००० वार्षिक अर्थसहाय्य नोंदणी, eKYC, स्थिती तपासा</p>
+            <span class="url-tag">pmkisan.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://farmer.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌾</div>
+          <div class="agri-link-info">
+            <h4>Farmer Portal - India</h4>
+            <p>बियाणे, खते, यंत्रसामग्री, योजना - एकाच पोर्टलवर</p>
+            <span class="url-tag">farmer.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://agristack.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏗️</div>
+          <div class="agri-link-info">
+            <h4>AgriStack - राष्ट्रीय पोर्टल</h4>
+            <p>डिजिटल कृषी पायाभूत सुविधा, फार्मर डेटाबेस</p>
+            <span class="url-tag">agristack.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 3. CROP INSURANCE -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        🌧️ पीक विमा | Crop Insurance
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र सरकार</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://pmfby.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">☔</div>
+          <div class="agri-link-info">
+            <h4>PMFBY - प्रधानमंत्री फसल बीमा योजना</h4>
+            <p>पीक विमा नोंदणी, दावे, स्थिती तपासा</p>
+            <span class="url-tag">pmfby.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pmfby.gov.in/farmerRegistrationForm" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📝</div>
+          <div class="agri-link-info">
+            <h4>PMFBY शेतकरी नोंदणी अर्ज</h4>
+            <p>थेट पीक विमा अर्ज नोंदणी फॉर्म</p>
+            <span class="url-tag">pmfby.gov.in/farmerRegistrationForm</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.aicofindia.com/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏢</div>
+          <div class="agri-link-info">
+            <h4>AIC - Agriculture Insurance Company</h4>
+            <p>कृषी विमा महामंडळ, पीक विमा दावे</p>
+            <span class="url-tag">aicofindia.com</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://fasalrin.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">💳</div>
+          <div class="agri-link-info">
+            <h4>Kisan Rin Portal - किसान कर्ज पोर्टल</h4>
+            <p>KCC लोन, कर्ज वितरण माहिती व स्थिती</p>
+            <span class="url-tag">fasalrin.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 4. SUBSIDIES & SCHEMES -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        💸 अनुदान व योजना | Subsidies & Schemes
+        <span class="portal-badge badge-state" style="margin-left:auto;">महाराष्ट्र शासन</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://mahadbt.maharashtra.gov.in/Farmer/RegistrationLogin/RegistrationLogin" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌱</div>
+          <div class="agri-link-info">
+            <h4>महाडीबीटी शेतकरी पोर्टल</h4>
+            <p>शेती अनुदान, DBT योजना, ट्रॅक्टर, पंप सबसिडी अर्ज</p>
+            <span class="url-tag">mahadbt.maharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://krishi.maharashtra.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏛️</div>
+          <div class="agri-link-info">
+            <h4>कृषी विभाग महाराष्ट्र</h4>
+            <p>शेती विभागाच्या सर्व योजना, परिपत्रके, माहिती</p>
+            <span class="url-tag">krishi.maharashtra.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://dbt.mhagri.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🚜</div>
+          <div class="agri-link-info">
+            <h4>DBT Agriculture Maharashtra</h4>
+            <p>कृषी DBT अनुदान, यंत्रसामग्री अनुदान अर्ज</p>
+            <span class="url-tag">dbt.mhagri.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.india.gov.in/department-agriculture-maharashtra" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🇮🇳</div>
+          <div class="agri-link-info">
+            <h4>India.gov.in - Maharashtra Agriculture</h4>
+            <p>राष्ट्रीय पोर्टल - महाराष्ट्र शेती विभाग माहिती</p>
+            <span class="url-tag">india.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://agriculture.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌿</div>
+          <div class="agri-link-info">
+            <h4>Ministry of Agriculture - India</h4>
+            <p>केंद्रीय कृषी मंत्रालय, सर्व राष्ट्रीय योजना</p>
+            <span class="url-tag">agriculture.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://agricoop.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🤝</div>
+          <div class="agri-link-info">
+            <h4>Dept. of Agriculture & Cooperation</h4>
+            <p>कृषी व सहकार विभाग - अधिकृत संकेतस्थळ</p>
+            <span class="url-tag">agricoop.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 5. ONLINE FORMS & CERTIFICATES -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        📑 ऑनलाईन प्रमाणपत्रे व सेवा | Online Certificates & Services
+        <span class="portal-badge badge-state" style="margin-left:auto;">महाराष्ट्र शासन</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🖥️</div>
+          <div class="agri-link-info">
+            <h4>आपले सरकार पोर्टल</h4>
+            <p>शेतकरी प्रमाणपत्र, उत्पन्न, जात, अधिवास प्रमाणपत्र अर्ज</p>
+            <span class="url-tag">aaplesarkar.mahaonline.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2318" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📜</div>
+          <div class="agri-link-info">
+            <h4>शेतकरी प्रमाणपत्र अर्ज</h4>
+            <p>Agriculturist Certificate - ऑनलाईन अर्ज करा</p>
+            <span class="url-tag">aaplesarkar.mahaonline.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://services.india.gov.in/service/detail/maharashtra-agriculturist-certificate-1" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏅</div>
+          <div class="agri-link-info">
+            <h4>राष्ट्रीय सेवा पोर्टल - शेतकरी प्रमाणपत्र</h4>
+            <p>India Services Portal - शेतकरी प्रमाणपत्र माहिती व अर्ज</p>
+            <span class="url-tag">services.india.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://mahaonline.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌐</div>
+          <div class="agri-link-info">
+            <h4>MahaOnline - सर्व सेवा</h4>
+            <p>सर्व सरकारी ऑनलाईन सेवा एकाच ठिकाणी</p>
+            <span class="url-tag">mahaonline.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://revenue.mah.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📂</div>
+          <div class="agri-link-info">
+            <h4>महसूल विभाग महाराष्ट्र</h4>
+            <p>Revenue Department - जमीन महसूल, फेरफार, नोंदी</p>
+            <span class="url-tag">revenue.mah.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://dishaportals.mahaonline.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🧭</div>
+          <div class="agri-link-info">
+            <h4>दिशा पोर्टल - महाराष्ट्र</h4>
+            <p>ग्रामीण विकास योजना, निधी ट्रॅकिंग</p>
+            <span class="url-tag">dishaportals.mahaonline.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 6. WATER / IRRIGATION -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        💧 सिंचन व पाणी | Irrigation & Water Resources
+        <span class="portal-badge badge-state" style="margin-left:auto;">महाराष्ट्र शासन</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://mahawrd.org/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">💧</div>
+          <div class="agri-link-info">
+            <h4>जलसंपदा विभाग महाराष्ट्र</h4>
+            <p>Water Resources Department - सिंचन, धरणे, पाणी वाटप</p>
+            <span class="url-tag">mahawrd.org</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pmksy.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🚿</div>
+          <div class="agri-link-info">
+            <h4>PM Krishi Sinchayee Yojana - PMKSY</h4>
+            <p>प्रधानमंत्री कृषी सिंचन योजना - ठिबक, तुषार सिंचन</p>
+            <span class="url-tag">pmksy.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://jaljeevanmission.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏞️</div>
+          <div class="agri-link-info">
+            <h4>जल जीवन मिशन</h4>
+            <p>ग्रामीण पाणी पुरवठा, नळ कनेक्शन योजना</p>
+            <span class="url-tag">jaljeevanmission.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://mwsip.org/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌊</div>
+          <div class="agri-link-info">
+            <h4>Maharashtra Water Sector Improvement</h4>
+            <p>जल क्षेत्र सुधारणा, सिंचन प्रकल्प माहिती</p>
+            <span class="url-tag">mwsip.org</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 7. MARKET & PRICE -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        📊 बाजारभाव व विपणन | Market Prices & Marketing
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र / राज्य</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://agmarknet.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📈</div>
+          <div class="agri-link-info">
+            <h4>Agmarknet - कृषी बाजारभाव</h4>
+            <p>रोजचे बाजारभाव, APMC दर, पीक किंमती</p>
+            <span class="url-tag">agmarknet.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://enam.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏪</div>
+          <div class="agri-link-info">
+            <h4>e-NAM - राष्ट्रीय कृषी बाजार</h4>
+            <p>ऑनलाईन कृषी बाजार, थेट खरेदी-विक्री</p>
+            <span class="url-tag">enam.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.msamb.com/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🍅</div>
+          <div class="agri-link-info">
+            <h4>MSAMB - महाराष्ट्र राज्य कृषी पणन</h4>
+            <p>APMC बाजार समिती, निर्यात माहिती</p>
+            <span class="url-tag">msamb.com</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://agricoop.nic.in/en/divisiontype/price-policy" target="_blank" rel="noopener">
+          <div class="agri-link-icon">💹</div>
+          <div class="agri-link-info">
+            <h4>MSP - किमान आधारभूत किंमत</h4>
+            <p>Minimum Support Price - सर्व पिकांचे MSP दर</p>
+            <span class="url-tag">agricoop.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 8. SOIL & SEEDS -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        🌱 माती, बियाणे व खते | Soil, Seeds & Fertilizers
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र / राज्य</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌍</div>
+          <div class="agri-link-info">
+            <h4>Soil Health Card - माती आरोग्य कार्ड</h4>
+            <p>जमिनीची आरोग्य तपासणी, खत शिफारस</p>
+            <span class="url-tag">soilhealth.dac.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://seednet.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌾</div>
+          <div class="agri-link-info">
+            <h4>SeedNet India - बियाणे माहिती</h4>
+            <p>बियाणे उपलब्धता, परवाना, वाण माहिती</p>
+            <span class="url-tag">seednet.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://iffco.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🧪</div>
+          <div class="agri-link-info">
+            <h4>IFFCO - खत माहिती</h4>
+            <p>इफको खते, नॅनो युरिया, शेतकरी सेवा</p>
+            <span class="url-tag">iffco.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://fert.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏭</div>
+          <div class="agri-link-info">
+            <h4>Fertilizer Department - खत विभाग</h4>
+            <p>खत परवाना, अनुदान, NBS योजना माहिती</p>
+            <span class="url-tag">fert.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 9. RURAL DEVELOPMENT -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        🏘️ ग्रामीण विकास | Rural Development
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र / राज्य</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://nrega.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">👷</div>
+          <div class="agri-link-info">
+            <h4>MGNREGA - मनरेगा</h4>
+            <p>रोजगार हमी योजना नोंदणी, जॉब कार्ड, हजेरी</p>
+            <span class="url-tag">nrega.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pmgsy.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🛣️</div>
+          <div class="agri-link-info">
+            <h4>PMGSY - ग्रामीण रस्ते योजना</h4>
+            <p>प्रधानमंत्री ग्राम सडक योजना माहिती</p>
+            <span class="url-tag">pmgsy.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://egramswaraj.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏛️</div>
+          <div class="agri-link-info">
+            <h4>e-GramSwaraj - ग्रामपंचायत पोर्टल</h4>
+            <p>ग्रामपंचायत लेखा, कामे, निधी माहिती</p>
+            <span class="url-tag">egramswaraj.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://rural.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌄</div>
+          <div class="agri-link-info">
+            <h4>Ministry of Rural Development</h4>
+            <p>ग्रामीण विकास मंत्रालय - सर्व ग्रामीण योजना</p>
+            <span class="url-tag">rural.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.panchayat.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏠</div>
+          <div class="agri-link-info">
+            <h4>Panchayati Raj Ministry</h4>
+            <p>पंचायती राज मंत्रालय - ग्रामपंचायत योजना</p>
+            <span class="url-tag">panchayat.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link_card" href="https://rdprd.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏗️</div>
+          <div class="agri-link-info">
+            <h4>Maharashtra Rural Development</h4>
+            <p>महाराष्ट्र ग्रामविकास व पंचायतराज विभाग</p>
+            <span class="url-tag">rdprd.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 10. WELFARE SCHEMES -->
+    <div class="agri-category">
+      <div class="agri-category-title">
+        🤲 शेतकरी कल्याण योजना | Farmer Welfare Schemes
+        <span class="portal-badge badge-central" style="margin-left:auto;">केंद्र सरकार</span>
+      </div>
+      <div class="agri-links-grid">
+        <a class="agri-link-card" href="https://www.india.gov.in/topics/agriculture" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🇮🇳</div>
+          <div class="agri-link-info">
+            <h4>India.gov.in - Agriculture Hub</h4>
+            <p>सर्व केंद्रीय कृषी योजना एकाच ठिकाणी</p>
+            <span class="url-tag">india.gov.in/topics/agriculture</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://mkisan.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">📱</div>
+          <div class="agri-link-info">
+            <h4>mKisan Portal</h4>
+            <p>मोबाईल SMS सेवा - हवामान, बाजारभाव, सल्ला</p>
+            <span class="url-tag">mkisan.gov.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.kisancall.gov.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">☎️</div>
+          <div class="agri-link-info">
+            <h4>Kisan Call Center - 1551</h4>
+            <p>शेतकरी हेल्पलाईन, कृषी समस्या निवारण</p>
+            <span class="url-tag">kisancall.gov.in | 📞 1551</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://pmayg.nic.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🏡</div>
+          <div class="agri-link-info">
+            <h4>PM Awas Yojana - Gramin</h4>
+            <p>प्रधानमंत्री आवास योजना ग्रामीण - घर अनुदान</p>
+            <span class="url-tag">pmayg.nic.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://www.kisansuvidha.in/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🌤️</div>
+          <div class="agri-link-info">
+            <h4>Kisan Suvidha App/Portal</h4>
+            <p>हवामान अंदाज, कीड नियंत्रण, बाजार माहिती</p>
+            <span class="url-tag">kisansuvidha.in</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+        <a class="agri-link-card" href="https://mahasamruddhimahamarg.com/" target="_blank" rel="noopener">
+          <div class="agri-link-icon">🛤️</div>
+          <div class="agri-link-info">
+            <h4>Maharashtra Agro - शेती उद्योग</h4>
+            <p>महाराष्ट्र कृषी उद्योग विकास महामंडळ</p>
+            <span class="url-tag">mahaagro.com</span>
+          </div>
+          <div class="agri-link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- HELPLINES BOX -->
+    <div style="background:linear-gradient(135deg,var(--navy),#283593);border-radius:12px;padding:22px;color:white;margin-top:10px;">
+      <h3 style="color:var(--gold);margin-bottom:14px;font-size:16px;">📞 महत्वाचे हेल्पलाईन नंबर | Important Helplines</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;">
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">PM-KISAN हेल्पलाईन</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">155261 / 1800-115-526</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">किसान कॉल सेंटर</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">1551</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">महाडीबीटी हेल्पलाईन</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">1800-233-4566</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">महाभूलेख हेल्पडेस्क</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">020-25501000</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">PMFBY हेल्पलाईन</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">1800-200-7710</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border-radius:8px;padding:12px;">
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">जिल्हा कृषी कार्यालय पुणे</div>
+          <div style="font-size:16px;font-weight:700;color:var(--gold);">020-26123000</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===================== OFFICIALS PAGE ===================== -->
+<div id="page-officials" class="page">
+  <div class="section-title"><h2>👥 ग्रामपंचायत अधिकारी व पदाधिकारी</h2></div>
+
+  <div class="officials-grid">
+    <div class="official-card">
+      <div class="official-avatar">👑</div>
+      <h3>श्री. [सरपंच नाव]</h3>
+      <div class="role">सरपंच</div>
+      <div class="contact">📞 9XXXXXXXXX</div>
+    </div>
+    <div class="official-card">
+      <div class="official-avatar" style="background:linear-gradient(135deg,var(--green),#4CAF50)">🏛️</div>
+      <h3>श्री. [उपसरपंच नाव]</h3>
+      <div class="role">उपसरपंच</div>
+      <div class="contact">📞 9XXXXXXXXX</div>
+    </div>
+    <div class="official-card">
+      <div class="official-avatar" style="background:linear-gradient(135deg,var(--navy),#3F51B5)">📋</div>
+      <h3>श्री. [ग्रामसेवक नाव]</h3>
+      <div class="role">ग्रामसेवक</div>
+      <div class="contact">📞 9XXXXXXXXX</div>
+    </div>
+    <div class="official-card">
+      <div class="official-avatar" style="background:linear-gradient(135deg,#9C27B0,#E91E63)">⚖️</div>
+      <h3>श्री. [तलाठी नाव]</h3>
+      <div class="role">तलाठी</div>
+      <div class="contact">📞 9XXXXXXXXX</div>
+    </div>
+  </div>
+
+  <!-- Official Application Forms -->
+  <div class="section-title"><h2>📝 अधिकारी अर्ज फॉर्म</h2></div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;max-width:900px;margin:0 auto 30px;padding:0 20px;">
+    <div class="service-card" onclick="showOfficialForm('sarpanch')">
+      <div class="icon">👑</div><h3>सरपंच अर्ज फॉर्म</h3><p>Sarpanch Form</p>
+    </div>
+    <div class="service-card" onclick="showOfficialForm('gramsevak')">
+      <div class="icon">📋</div><h3>ग्रामसेवक अर्ज फॉर्म</h3><p>Gramsevak Form</p>
+    </div>
+    <div class="service-card" onclick="showOfficialForm('talathi')">
+      <div class="icon">⚖️</div><h3>तलाठी अर्ज फॉर्म</h3><p>Talathi Form</p>
+    </div>
+  </div>
+
+  <div id="officialFormArea" style="display:none;" class="form-container">
+    <div id="officialFormContent"></div>
+  </div>
+</div>
+
+<!-- ===================== NOTICES PAGE ===================== -->
+<div id="page-notices" class="page">
+  <div class="section-title"><h2>📢 सूचना फलक | Notice Board</h2></div>
+  <div class="notice-list">
+    <div class="notice-item">
+      <div class="notice-icon">📢</div>
+      <div class="notice-text">
+        <h4>ग्रामसभा सूचना <span class="badge badge-new">नवीन</span></h4>
+        <p>दि. २५ एप्रिल २०२५ रोजी सकाळी १० वाजता ग्रामसभा आयोजित. विषय: ग्राम विकास आराखडा, पाणी पुरवठा योजना.</p>
+        <span class="notice-date">📅 एप्रिल १८, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:var(--green)">
+      <div class="notice-icon">💧</div>
+      <div class="notice-text">
+        <h4>पाणी पुरवठा वेळापत्रक</h4>
+        <p>नवीन वेळापत्रक: सकाळी ७-९ व संध्याकाळी ५-७. पाणीटंचाई काळात काटकसर करा.</p>
+        <span class="notice-date">📅 एप्रिल १५, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:#D32F2F">
+      <div class="notice-icon">⚠️</div>
+      <div class="notice-text">
+        <h4>मालमत्ता कर भरण्याची अंतिम तारीख <span class="badge badge-urgent">तातडी</span></h4>
+        <p>मालमत्ता कर भरण्याची अंतिम तारीख ३० एप्रिल २०२५. न भरल्यास दंड आकारण्यात येईल.</p>
+        <span class="notice-date">📅 एप्रिल १०, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:#FF9800">
+      <div class="notice-icon">🏗️</div>
+      <div class="notice-text">
+        <h4>रस्ते दुरुस्ती काम</h4>
+        <p>मुख्य रस्त्याचे डांबरीकरण काम दि. ५ मे पासून सुरू होणार. नागरिकांनी गैरसोय क्षमा करावी.</p>
+        <span class="notice-date">📅 एप्रिल ८, २०२५</span>
+      </div>
+    </div>
+    <div class="notice-item" style="border-left-color:#9C27B0">
+      <div class="notice-icon">📋</div>
+      <div class="notice-text">
+        <h4>आयुष्यमान भारत नोंदणी</h4>
+        <p>आयुष्यमान भारत आरोग्य योजनेसाठी नोंदणी सुरू. पात्र कुटुंबांनी ग्रामपंचायत कार्यालयात येऊन नोंदणी करावी.</p>
+        <span class="notice-date">📅 एप्रिल ५, २०२५</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== CONTACT PAGE ===================== -->
+<div id="page-contact" class="page">
+  <div class="section-title"><h2>📞 संपर्क | Contact Us</h2></div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="icon">🏛️</div>
+      <h3>ग्रामपंचायत कार्यालय</h3>
+      <p>नानेकरवाडी, तालुका खेड<br>जिल्हा पुणे, महाराष्ट्र - ४१०५०१</p>
+    </div>
+    <div class="contact-card">
+      <div class="icon">📞</div>
+      <h3>दूरध्वनी</h3>
+      <p><a href="tel:020XXXXXXXX">020-XXXXXXXX</a><br><a href="tel:9XXXXXXXXX">9XXXXXXXXX</a> (सरपंच)</p>
+    </div>
+    <div class="contact-card">
+      <div class="icon">📧</div>
+      <h3>ईमेल</h3>
+      <p><a href="mailto:grampanchayat.nanekarwadi@gmail.com">grampanchayat.nanekarwadi@gmail.com</a></p>
+    </div>
+    <div class="contact-card">
+      <div class="icon">⏰</div>
+      <h3>कार्यालय वेळ</h3>
+      <p>सोमवार - शनिवार<br>सकाळी १०:०० - संध्याकाळी ५:३०</p>
+    </div>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="form-container" style="max-width:700px;">
+    <div class="form-header">
+      <div style="font-size:28px">✉️</div>
+      <div><h2>संदेश पाठवा | Send Message</h2></div>
+    </div>
+    <div class="form-body">
+      <div class="form-grid">
+        <div class="form-group"><label>नाव <span class="req">*</span></label><input type="text" placeholder="आपले नाव"></div>
+        <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+        <div class="form-group full"><label>ईमेल</label><input type="email" placeholder="email@example.com"></div>
+        <div class="form-group full"><label>विषय <span class="req">*</span></label><input type="text" placeholder="संदेशाचा विषय"></div>
+        <div class="form-group full"><label>संदेश <span class="req">*</span></label><textarea style="min-height:120px;" placeholder="आपला संदेश लिहा..."></textarea></div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-primary" onclick="submitForm('संपर्क संदेश')">📤 संदेश पाठवा</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== LOGIN MODAL ===================== -->
+<div id="loginModal" class="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+    <h2>🔐 खाते | Account</h2>
+    <div class="modal-tabs">
+      <button class="modal-tab active" onclick="switchTab('loginTab','login')">लॉगिन</button>
+      <button class="modal-tab" onclick="switchTab('registerTab','register')">नोंदणी</button>
+    </div>
+    <div id="loginTab" class="tab-content active">
+      <div class="form-group" style="margin-bottom:12px;">
+        <label>मोबाईल / ईमेल</label>
+        <input type="text" placeholder="मोबाईल नंबर किंवा ईमेल">
+      </div>
+      <div class="form-group" style="margin-bottom:12px;">
+        <label>पासवर्ड</label>
+        <input type="password" placeholder="पासवर्ड टाका">
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:12px;">
+        <label><input type="checkbox"> मला लक्षात ठेवा</label>
+        <a href="#" style="color:var(--saffron);">पासवर्ड विसरलात?</a>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="loginUser()">🔐 लॉगिन करा</button>
+    </div>
+    <div id="registerTab" class="tab-content">
+      <div class="form-grid" style="margin-bottom:12px;">
+        <div class="form-group"><label>पूर्ण नाव <span class="req">*</span></label><input type="text" id="regName" placeholder="नाव"></div>
+        <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" id="regMob" placeholder="9XXXXXXXXX"></div>
+        <div class="form-group full"><label>ईमेल <span class="req">*</span></label><input type="email" id="regEmail" placeholder="email@example.com"></div>
+        <div class="form-group"><label>पासवर्ड <span class="req">*</span></label><input type="password" id="regPass" placeholder="पासवर्ड"></div>
+        <div class="form-group"><label>पासवर्ड पुन्हा <span class="req">*</span></label><input type="password" placeholder="पुन्हा टाका"></div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-top:8px;" onclick="registerUser()">📝 नोंदणी करा</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== EMAIL MODAL ===================== -->
+<div id="emailModal" class="modal-overlay">
+  <div class="modal" style="max-width:550px;width:95%;">
+    <button class="modal-close" onclick="closeModal('emailModal')">✕</button>
+    <h2>📧 ईमेल पाठवा | Send Email</h2>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>प्रेषक (From)</label>
+      <input type="email" value="grampanchayat.nanekarwadi@gmail.com" readonly style="background:#f5f5f5;">
+    </div>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>प्राप्तकर्ता (To) <span class="req">*</span></label>
+      <input type="email" id="emailTo" placeholder="to@example.com">
+    </div>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>CC</label>
+      <input type="email" placeholder="cc@example.com">
+    </div>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>विषय (Subject) <span class="req">*</span></label>
+      <input type="text" id="emailSubj" placeholder="ईमेल विषय">
+    </div>
+    <div class="form-group" style="margin-bottom:10px;">
+      <label>संदेश (Message) <span class="req">*</span></label>
+      <textarea id="emailBody" style="min-height:130px;" placeholder="आपला संदेश लिहा..."></textarea>
+    </div>
+    <div class="form-group" style="margin-bottom:14px;">
+      <label>संलग्नक (Attachment)</label>
+      <div class="upload-box" style="padding:12px;">
+        <input type="file" multiple>
+        <strong>📎 फाईल जोडा</strong>
+        <p>PDF / JPG / PNG (Max 10MB)</p>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;">
+      <button class="btn btn-grey" onclick="closeModal('emailModal')">❌ रद्द</button>
+      <button class="btn btn-primary" style="flex:1;" onclick="sendEmail()">📤 ईमेल पाठवा</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span id="toastIcon">✅</span>
+  <span id="toastMsg">अर्ज यशस्वीरित्या सादर झाला!</span>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>🏛️ नानेकरवाडी ग्रामपंचायत</h3>
+      <p>तालुका खेड, जिल्हा पुणे, महाराष्ट्र - ४१०५०१<br>
+      📞 020-XXXXXXXX | 📧 grampanchayat.nanekarwadi@gmail.com<br>
+      सोमवार - शनिवार | सकाळी १०:०० - संध्याकाळी ५:३०</p>
+    </div>
+    <div class="footer-col">
+      <h4>🔗 जलद दुवे</h4>
+      <a onclick="showPage('form712')">७/१२ उतारा</a>
+      <a onclick="showPage('form8a')">८अ उतारा</a>
+      <a onclick="showPage('property')">मालमत्ता पत्रक</a>
+      <a onclick="showPage('citysurvey')">सिटी सर्वे</a>
+    </div>
+    <div class="footer-col">
+      <h4>📑 अर्ज सेवा</h4>
+      <a onclick="showPage('varas')">वारस नोंद</a>
+      <a onclick="showPage('gift')">जमीन बक्षीस</a>
+      <a onclick="showPage('kulkayada')">कुळ कायदा</a>
+      <a onclick="showPage('officials')">अधिकारी अर्ज</a>
+    </div>
+    <div class="footer-col">
+      <h4>ℹ️ माहिती</h4>
+      <a onclick="showPage('agrilinks')">🌾 शेती सरकारी पोर्टल</a>
+      <a onclick="showPage('notices')">सूचना फलक</a>
+      <a onclick="showPage('officials')">अधिकारी</a>
+      <a onclick="showPage('contact')">संपर्क</a>
+      <a onclick="openModal('loginModal')">लॉगिन / नोंदणी</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="copyright">© २०२५ पान्सरे कॉम्पुटर एज्युकेशन, चाकण | Pansare Computer Education, Chakan</div>
+    <div style="margin-top:5px;">All Rights Reserved | Website Designed & Developed by Pansare Computer Education, Chakan</div>
+    <div style="margin-top:5px;">नानेकरवाडी ग्रामपंचायत, तालुका खेड, जिल्हा पुणे, महाराष्ट्र शासन</div>
+  </div>
+</footer>
+
+<script>
+// ===== NAVIGATION =====
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+  const page = document.getElementById('page-' + id);
+  const navEl = document.getElementById('nav-' + id);
+  if (page) page.classList.add('active');
+  if (navEl) navEl.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  initCanvases();
+}
+
+// ===== MODAL =====
+function openModal(id) {
+  document.getElementById(id).classList.add('active');
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('active');
+}
+
+// Close modal on overlay click
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', function(e) {
+    if (e.target === this) this.classList.remove('active');
+  });
+});
+
+// ===== TABS =====
+function switchTab(tabId, type) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.modal-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// ===== PHOTO PREVIEW =====
+function previewImg(input, previewId) {
+  const file = input.files[0];
+  if (file) {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const img = document.getElementById(previewId);
+      if (img) {
+        img.src = e.target.result;
+        img.style.display = 'block';
+      }
+    };
+    reader.readAsDataURL(file);
+  }
+}
+
+// ===== SIGNATURE CANVAS =====
+const canvasStates = {};
+
+function initCanvas(canvasId) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas || canvasStates[canvasId]) return;
+  const ctx = canvas.getContext('2d');
+  let drawing = false;
+
+  canvasStates[canvasId] = { ctx, drawing: false };
+
+  function getPos(e) {
+    const rect = canvas.getBoundingClientRect();
+    const touch = e.touches ? e.touches[0] : e;
+    return {
+      x: touch.clientX - rect.left,
+      y: touch.clientY - rect.top
+    };
+  }
+
+  canvas.addEventListener('mousedown', e => { drawing = true; const p = getPos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); });
+  canvas.addEventListener('mousemove', e => { if (!drawing) return; const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.strokeStyle = '#1A1A2E'; ctx.lineWidth = 1.8; ctx.lineCap = 'round'; ctx.stroke(); });
+  canvas.addEventListener('mouseup', () => drawing = false);
+  canvas.addEventListener('mouseleave', () => drawing = false);
+  canvas.addEventListener('touchstart', e => { e.preventDefault(); drawing = true; const p = getPos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); });
+  canvas.addEventListener('touchmove', e => { e.preventDefault(); if (!drawing) return; const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.strokeStyle = '#1A1A2E'; ctx.lineWidth = 1.8; ctx.lineCap = 'round'; ctx.stroke(); });
+  canvas.addEventListener('touchend', () => drawing = false);
+}
+
+function initCanvases() {
+  setTimeout(() => {
+    document.querySelectorAll('[id^="signCanvas"]').forEach(c => {
+      if (c.id) initCanvas(c.id);
+    });
+  }, 100);
+}
+
+function clearSign(canvasId) {
+  const canvas = document.getElementById(canvasId);
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+}
+
+function saveSign(canvasId) {
+  const canvas = document.getElementById(canvasId);
+  if (canvas) {
+    const dataURL = canvas.toDataURL('image/png');
+    showToast('✅', 'स्वाक्षरी सेव्ह झाली!');
+  }
+}
+
+// Initialize on load
+window.addEventListener('load', initCanvases);
+
+// ===== FORM FUNCTIONS =====
+function clearForm() {
+  const activePage = document.querySelector('.page.active');
+  if (!activePage) return;
+  activePage.querySelectorAll('input[type="text"], input[type="tel"], input[type="email"], input[type="number"], textarea').forEach(el => el.value = '');
+  activePage.querySelectorAll('input[type="date"]').forEach(el => el.value = '');
+  activePage.querySelectorAll('img.preview-img').forEach(img => { img.src = ''; img.style.display = 'none'; });
+  activePage.querySelectorAll('[id^="signCanvas"]').forEach(c => { const ctx = c.getContext('2d'); ctx.clearRect(0,0,c.width,c.height); });
+  showToast('🗑️', 'फॉर्म साफ झाला.');
+}
+
+function submitForm(formName) {
+  const appNo = Math.floor(Math.random() * 90000) + 10000;
+  showToast('✅', `${formName} अर्ज यशस्वीरित्या सादर झाला! अर्ज क्रमांक: NW-${appNo}`);
+}
+
+function downloadPDF(formName) {
+  showToast('📥', `${formName} PDF डाउनलोड होत आहे...`);
+  setTimeout(() => {
+    const content = `
+NANEKARWADI GRAMPANCHAYAT
+${formName}
+Application No: NW-${Math.floor(Math.random()*90000+10000)}
+Date: ${new Date().toLocaleDateString('mr-IN')}
+District: Pune | Taluka: Khed | Village: Nanekarwadi
+---
+© Pansare Computer Education, Chakan
+    `;
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${formName.replace(/ /g,'_')}.txt`;
+    a.click();
+    showToast('✅', 'PDF डाउनलोड झाला!');
+  }, 1000);
+}
+
+function printForm() {
+  showToast('🖨️', 'प्रिंट तयार होत आहे...');
+  setTimeout(() => window.print(), 500);
+}
+
+function previewForm(type) {
+  const area = document.getElementById('printarea' + type);
+  if (!area) return;
+  const nameEl = document.getElementById('f' + type + 'name');
+  const mobEl = document.getElementById('f' + type + 'mob');
+  const surveyEl = document.getElementById('f' + type + 'survey');
+  if (document.getElementById('pname' + type) && nameEl) document.getElementById('pname' + type).textContent = nameEl.value || '-';
+  if (document.getElementById('pmob' + type) && mobEl) document.getElementById('pmob' + type).textContent = mobEl.value || '-';
+  if (document.getElementById('psurvey' + type) && surveyEl) document.getElementById('psurvey' + type).textContent = surveyEl.value || '-';
+  if (document.getElementById('pdate' + type)) document.getElementById('pdate' + type).textContent = new Date().toLocaleDateString('mr-IN');
+  if (document.getElementById('appno')) document.getElementById('appno').textContent = Math.floor(Math.random()*90000+10000);
+  area.style.display = 'block';
+  area.scrollIntoView({ behavior: 'smooth' });
+}
+
+function hidePrint(id) {
+  document.getElementById(id).style.display = 'none';
+}
+
+// ===== AUTH =====
+function loginUser() {
+  showToast('✅', 'लॉगिन यशस्वी!');
+  closeModal('loginModal');
+}
+
+function registerUser() {
+  const name = document.getElementById('regName').value;
+  if (!name) { showToast('⚠️', 'कृपया नाव भरा'); return; }
+  showToast('✅', `${name} - नोंदणी यशस्वी! OTP पाठवण्यात आला.`);
+  closeModal('loginModal');
+}
+
+// ===== EMAIL =====
+function sendEmail() {
+  const to = document.getElementById('emailTo').value;
+  const subj = document.getElementById('emailSubj').value;
+  if (!to || !subj) { showToast('⚠️', 'कृपया To व Subject भरा'); return; }
+  showToast('📧', `ईमेल ${to} ला यशस्वीरित्या पाठवला!`);
+  closeModal('emailModal');
+}
+
+// ===== OFFICIAL FORMS =====
+function showOfficialForm(type) {
+  const area = document.getElementById('officialFormArea');
+  const content = document.getElementById('officialFormContent');
+  const titles = {
+    sarpanch: { title: 'सरपंच अर्ज | Sarpanch Application', icon: '👑' },
+    gramsevak: { title: 'ग्रामसेवक अर्ज | Gramsevak Application', icon: '📋' },
+    talathi: { title: 'तलाठी अर्ज | Talathi Application', icon: '⚖️' }
+  };
+  const t = titles[type];
+  content.innerHTML = `
+    <div class="form-header">
+      <div style="font-size:32px">${t.icon}</div>
+      <div><h2>${t.title}</h2><p>नानेकरवाडी ग्रामपंचायत, तालुका खेड, जिल्हा पुणे</p></div>
+    </div>
+    <div class="form-body">
+      <div class="form-section">
+        <h3>👤 अर्जदाराची माहिती</h3>
+        <div class="form-grid">
+          <div class="form-group"><label>पूर्ण नाव <span class="req">*</span></label><input type="text" placeholder="नाव लिहा"></div>
+          <div class="form-group"><label>वडिलांचे नाव</label><input type="text" placeholder="वडिलांचे नाव"></div>
+          <div class="form-group"><label>जन्म तारीख</label><input type="date"></div>
+          <div class="form-group"><label>शैक्षणिक पात्रता</label><input type="text" placeholder="उदा: B.Sc, MSW"></div>
+          <div class="form-group"><label>मोबाईल <span class="req">*</span></label><input type="tel" placeholder="9XXXXXXXXX"></div>
+          <div class="form-group"><label>ईमेल</label><input type="email" placeholder="email@example.com"></div>
+          <div class="form-group full"><label>पत्ता</label><textarea placeholder="संपूर्ण पत्ता..."></textarea></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>📸 फोटो व स्वाक्षरी</h3>
+        <div class="form-grid three">
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">अर्जदाराचा फोटो <span class="req">*</span></label>
+            <div class="upload-box">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prevOff')">
+              <div class="upload-icon">📷</div><strong>फोटो अपलोड</strong>
+              <img id="prevOff" class="preview-img">
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">ओळखपत्र</label>
+            <div class="upload-box">
+              <input type="file" accept="image/*,application/pdf">
+              <div class="upload-icon">🪪</div><strong>ओळखपत्र अपलोड</strong>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:6px;font-size:12px;font-weight:600;">स्वाक्षरी</label>
+            <div class="sign-canvas-wrap">
+              <canvas id="signCanvasOff" width="180" height="70" style="border:2px solid var(--saffron);border-radius:6px;background:white;cursor:crosshair;"></canvas>
+              <div class="canvas-btns">
+                <button class="btn btn-sm btn-grey" onclick="clearSign('signCanvasOff')">🗑️ साफ</button>
+                <button class="btn btn-sm btn-success" onclick="saveSign('signCanvasOff')">💾 सेव्ह</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-grey" onclick="clearForm()">🗑️ रद्द</button>
+        <button class="btn btn-navy" onclick="downloadPDF('${t.title}')">📥 PDF</button>
+        <button class="btn btn-success" onclick="printForm()">🖨️ प्रिंट</button>
+        <button class="btn btn-primary" onclick="submitForm('${t.title}')">✅ सादर करा</button>
+      </div>
+    </div>
+  `;
+  area.style.display = 'block';
+  setTimeout(() => initCanvas('signCanvasOff'), 100);
+  area.scrollIntoView({ behavior: 'smooth' });
+}
+
+// ===== TOAST =====
+let toastTimer = null;
+function showToast(icon, msg) {
+  const t = document.getElementById('toast');
+  document.getElementById('toastIcon').textContent = icon;
+  document.getElementById('toastMsg').textContent = msg;
+  t.classList.add('show');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 3500);
+}
+</script>
+</body>
+</html>
